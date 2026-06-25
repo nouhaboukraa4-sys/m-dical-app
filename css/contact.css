@@ -1,0 +1,97 @@
+/* MAIN */
+main{
+    min-height: 80vh;
+    padding: 60px 20px;
+    background-color: #f4f8fb;
+}
+
+/* Section contact */
+.contact-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Carte de contact */
+.contact-card{
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Titres */
+.contact-card h1,
+.contact-card h2{
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.contact-card p{
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Formulaire */
+.contact-card form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+.contact-card label{
+    font-weight: 600;
+    color: #333;
+}
+
+/* Champs */
+.contact-card input,
+.contact-card textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Effet au focus */
+.contact-card input:focus,
+.contact-card textarea:focus{
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37,99,235,0.3);
+}
+
+/* Bouton */
+.contact-card button{
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-card button:hover{
+    background-color: #1d4ed8;
+}
+
+/* Informations de contact */
+.contact-info{
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.contact-info p{
+    margin: 10px 0;
+    text-align: left;
+}
